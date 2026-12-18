@@ -1,3 +1,6 @@
 * text=auto eol=lf
 *.webp binary
 *.png binary
+
+# Les espaces de contexte font partie des diffs sources conservés.
+*.diff whitespace=-blank-at-eol
