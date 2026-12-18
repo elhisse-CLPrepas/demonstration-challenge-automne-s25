@@ -1,4 +1,4 @@
-﻿# Le challenge par les preuves — LN-IA
+# Le challenge par les preuves — LN-IA
 
 Présentation Vite du cas réel du Challenge 100 Jours, Relance Automne 2026. Le projet documente la conception et la maintenance effectives du dispositif : sept preuves, matrice, correction Git réelle, organigrammes, algorithme de sélection et fiche exportable.
 
@@ -40,7 +40,7 @@ La correction réelle de la palette S25 provient des commits 0bf2b15 et 04fe206,
 
 Dépôt dédié : https://github.com/elhisse-CLPrepas/demonstration-challenge-automne-s25
 
-URL prévue : https://elhisse-clprepas.github.io/demonstration-challenge-automne-s25/
+Présentation publiée et vérifiée : https://elhisse-clprepas.github.io/demonstration-challenge-automne-s25/
 
 Chaque push sur main exécute le workflow Pages : npm ci, npm run check, puis déploiement de dist. Configuration Pages : source GitHub Actions. La trace effective de publication se trouve dans docs/PUBLICATION.md lorsqu’elle a été exécutée.
 
@@ -49,3 +49,5 @@ Références de configuration : [déploiement Vite sur GitHub Pages](https://vit
 ## Maintenir
 
 Modifier src/main.js pour les vues, src/style.css pour l’interface et src/evidence.json pour les métadonnées. Actualiser les extraits et le manifeste ensemble lors d’une nouvelle sélection. Relancer les contrôles, tester les changements puis créer un nouveau commit. Ne pas transférer l’ancien dossier V1 de cas pédagogiques vers cette publication.
+
+Recette publique : 27 contrôles réussis. [Trace de publication](docs/PUBLICATION.md) et [rapport qualité](docs/RAPPORT-QUALITE.md).

@@ -4,6 +4,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 const root=path.resolve(import.meta.dirname,'..');
 const url=process.argv[2]||'http://127.0.0.1:4185/demonstration-challenge-automne-s25/';
+const suffix=new URL(url).hostname==='127.0.0.1'?'':'-public';
 const executablePath=process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE||'C:/Users/Utilisateur/AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe';
 await access(executablePath);
 const browser=await chromium.launch({headless:true,executablePath});
@@ -17,13 +18,13 @@ try{
  check('Treize vues présentes',await page.locator('.slide').count()===13);
  check('Sept cartes de preuve',await page.locator('.proof').count()===7);
  check('Aucun débordement global bureau',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
- await page.screenshot({path:path.join(root,'docs/recette-bureau.png')});
+ await page.screenshot({path:path.join(root,`docs/recette-bureau${suffix}.png`)});
  await page.locator('#notes').click();check('Notes affichées',await page.locator('.speaker-note').first().isVisible());
  await page.locator('[data-nav="4"]').click();await page.locator('.proof[data-proof="P02"]').click();
  check('Dialogue de preuve ouvert',await page.locator('#source-dialog').evaluate(d=>d.open));
  check('Provenance et réserve présentes',(await page.locator('#source-body').innerText()).includes('RAPPORT-CONTROLE-SEANCE-06.md'));
  await page.keyboard.press('Escape');check('Focus revenu sur la carte',await page.evaluate(()=>document.activeElement?.dataset.proof==='P02'));
- await page.locator('[data-nav="3"]').click();await page.locator('#methode').screenshot({path:path.join(root,'docs/recette-organigramme.png')});
+ await page.locator('[data-nav="3"]').click();await page.locator('#methode').screenshot({path:path.join(root,`docs/recette-organigramme${suffix}.png`)});
  await page.locator('[data-nav="7"]').click();await page.locator('#candidate').selectOption('P05');
  check('Algorithme actualisé pour P05',(await page.locator('#decision').innerText()).includes('P05'));
  await page.locator('summary').click();check('Pseudo-code consultable',await page.locator('details').evaluate(d=>d.open));
@@ -38,12 +39,12 @@ try{
  check('Export Markdown effectif',download.suggestedFilename().endsWith('.md')&&content.includes('Recette de la présentation'));
  await page.setViewportSize({width:390,height:844});await page.locator('[data-nav="0"]').click();
  check('Aucun débordement global mobile',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
- await page.screenshot({path:path.join(root,'docs/recette-mobile.png')});
+ await page.screenshot({path:path.join(root,`docs/recette-mobile${suffix}.png`)});
  await page.locator('[data-nav="7"]').click();check('Algorithme mobile sans débordement',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await page.locator('#projection').click();check('Projection mobile avec une vue',await page.locator('.slide:visible').count()===1);await page.locator('#projection').click();
  const links=await page.locator('a[download]').evaluateAll(as=>[...new Set(as.map(a=>a.href))]);
  for(const href of links){const r=await page.request.get(href);check('Téléchargement HTTP 200 '+new URL(href).pathname,r.status()===200)}
  check('Aucune exception JavaScript',errors.length===0);check('Aucune ressource locale en erreur',failed.length===0);
  const report={date:new Date().toISOString(),url,checks,errors,failed,browser:browser.version(),widths:[1440,390],resultat:'CONFORME',limite:'Navigateur headless isolé ; aucun lecteur écran ni appareil physique testé. Les données saisies sont des données de recette.'};
- await writeFile(path.join(root,'docs/recette-navigateur.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
+ await writeFile(path.join(root,`docs/recette-navigateur${suffix}.json`),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
 }finally{await browser.close()}

@@ -33,3 +33,7 @@ Aucun lecteur d’écran ni appareil physique testé. Les rapports historiques d
 ## Publication
 
 La preuve de création du dépôt, de push et de déploiement sera conservée dans PUBLICATION.md après exécution. La copie publique de ce rapport sera actualisée avec les constats effectifs.
+
+## Recette publique effectuée
+
+27/27 contrôles réussis sur l’URL Pages réelle. Rapport recette-navigateur-public.json. Première exécution Actions 50347691641 : success. Les ressources et les interactions décrites ont été vérifiées sur la publication. Aucun appareil physique ni lecteur d’écran testé.

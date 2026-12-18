@@ -26,3 +26,7 @@ Le corpus complet de 8 626 fichiers n’a pas été lu. Les anciens ateliers n�
 ## Recette actuelle de la présentation Vite
 
 Compilation et contrôle des 25 liens Markdown conformes. Recette Chromium isolé : 27/27 vérifications réussies. Navigation, notes, source, projection, clavier, algorithme, export Markdown et affichage à 390 px contrôlés. Aucune exception JavaScript ni ressource locale en erreur. Captures bureau et mobile inspectées. Aucun lecteur d’écran ni appareil physique testé. Le rapport technique complet et les mesures brutes figurent dans le dépôt GitHub, dossier docs/.
+
+## Publication effectivement réalisée
+
+Dépôt dédié et GitHub Pages en ligne. Première exécution Actions 50347691641 réussie. Recette sur la vraie URL publique : 27/27 contrôles conformes. Les rapports et captures publics sont conservés dans le dossier docs/ du dépôt. La validation pédagogique finale demeure au pilote.

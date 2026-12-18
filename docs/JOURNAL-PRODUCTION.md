@@ -9,3 +9,12 @@ Le cas retenu est la production et la maintenance effectives du dispositif LN-IA
 Sept réalisations documentaires et techniques sont qualifiées, M01 à M07. Sources ouvertes, empreintes SHA-256 calculées, dépôts et commits locaux relevés. Pour les dépôts appartenant au compte de sandbox, lecture Git avec une exception safe.directory limitée à la commande et au chemin exact, sans modification globale de configuration.
 
 L’avant/après provient des commits existants 0bf2b15 et 04fe206 de S25. Les anciennes branches, fichiers et modifications de l’atelier restent intacts.
+
+
+## Déploiement et recette publique
+
+Installation depuis le cache local, build et 25 liens Markdown vérifiés. Recette locale puis publique : 27 contrôles conformes pour chaque exécution. Captures inspectées. Le contexte de téléchargement du navigateur de recette a été corrigé avant la réussite complète.
+
+Dépôt distant initialement vide, README initialisé par API. Incompatibilité client SHA-1 / serveur SHA-256 résolue par un dépôt local compatible, récupération du point de départ distant puis commits de sources et de rapports. Push normal réussi, sans force. Les premiers historiques restent sauvegardés localement hors de la publication.
+
+GitHub Actions 50347691641 a terminé en succès. L’URL publique et les téléchargements ont été testés. Les résultats détaillés et la trace de publication sont dans PUBLICATION.md et recette-navigateur-public.json.
