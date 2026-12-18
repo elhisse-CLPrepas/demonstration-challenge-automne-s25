@@ -23,3 +23,8 @@ GitHub Actions 50347691641 a terminé en succès. L’URL publique et les télé
 ## v1.1.0 — Trois preuves GitHub supplémentaires
 
 Recherche connecteur GitHub puis lecture des références fixes et diffs. P08 : PWA réelle Module 05. P09 : correctif du bouton Appliquer de la PWA Entrepreneur, deux commits et rapport daté. P10 : dépôt autonome S23, commit initial et synchronisation. Les exécutions fictives et archives S22 ne deviennent pas des preuves nouvelles. Sept preuves conservées, dix au total, quatorze vues.
+
+
+## Clôture v1.1.0
+
+Workflow 50352594787 réussi, recette publique 37/37 conforme. Rapports et captures conservés séparément de v1.0. Le commit de clôture est documentaire avec skip ci ; aucun changement applicatif postérieur à la recette.

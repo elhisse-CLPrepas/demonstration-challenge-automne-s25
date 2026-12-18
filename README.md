@@ -57,3 +57,5 @@ Recette publique : 27 contrôles réussis. [Trace de publication](docs/PUBLICATI
 P08 : PWA réelle du Module 05. P09 : correctif versionné du bouton de mise à jour PWA, commits 2c49fd3 et 12bd928. P10 : dépôt autonome S23 et synchronisation GitHub, commits 9db79c3 et a6f6e10. Les références fixes, extraits et diffs sont inclus. Les tests historiques restent datés ; les vérifications actuelles figurent dans les rapports v1.1.
 
 Rapport actuel : [qualité v1.1.0](docs/RAPPORT-QUALITE-v1.1.md). Les chiffres 27 des recettes précédentes décrivent la v1.0.
+
+Version v1.1.0 publiée : dix preuves, quatorze vues, 37 contrôles réussis localement et publiquement, plus cinq contrôles PWA distincts. [Trace v1.1](docs/PUBLICATION-v1.1.md). [Nouvelles preuves](https://elhisse-clprepas.github.io/demonstration-challenge-automne-s25/#productions-github).

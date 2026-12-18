@@ -1,3 +1,5 @@
+> Version actuelle : [publication v1.1.0](PUBLICATION-v1.1.md). Le relevé ci-dessous conserve la première publication v1.0.0.
+
 # Publication réelle — Challenge Automne S25
 
 ## Dépôt et site

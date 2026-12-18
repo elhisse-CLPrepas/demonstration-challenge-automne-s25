@@ -25,3 +25,7 @@ P08 : aucune installation système ni mise à jour entre installations existante
 ## Publication
 
 La publication v1.1 est déclenchée après ces contrôles. La recette sur la vraie URL sera conservée dans recette-navigateur-public.json et la trace de mise à jour dans PUBLICATION-v1.1.md. Les rapports v1.0 restent des historiques de cette version.
+
+## Recette publique terminée
+
+37/37 contrôles conformes sur la vraie URL Pages après le workflow 50352594787 terminé en succès. Rapports et captures conservés sous les noms public-v1.1. Les limites P08, P09 et P10 restent applicables.

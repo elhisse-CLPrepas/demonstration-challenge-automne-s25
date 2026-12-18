@@ -4,7 +4,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 const root=path.resolve(import.meta.dirname,'..');
 const url=process.argv[2]||'http://127.0.0.1:4185/demonstration-challenge-automne-s25/';
-const suffix=new URL(url).hostname==='127.0.0.1'?'':'-public';
+const suffix=(new URL(url).hostname==='127.0.0.1'?'':'-public')+(process.env.RECETTE_VERSION?'-'+process.env.RECETTE_VERSION:'');
 const executablePath=process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE||'C:/Users/Utilisateur/AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe';
 await access(executablePath);
 const browser=await chromium.launch({headless:true,executablePath});
