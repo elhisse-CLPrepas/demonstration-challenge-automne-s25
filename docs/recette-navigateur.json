@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-18T16:14:09.148Z",
+  "url": "http://127.0.0.1:4185/demonstration-challenge-automne-s25/",
+  "checks": [
+    {
+      "name": "Accueil HTTP 200",
+      "ok": true
+    },
+    {
+      "name": "Treize vues présentes",
+      "ok": true
+    },
+    {
+      "name": "Sept cartes de preuve",
+      "ok": true
+    },
+    {
+      "name": "Aucun débordement global bureau",
+      "ok": true
+    },
+    {
+      "name": "Notes affichées",
+      "ok": true
+    },
+    {
+      "name": "Dialogue de preuve ouvert",
+      "ok": true
+    },
+    {
+      "name": "Provenance et réserve présentes",
+      "ok": true
+    },
+    {
+      "name": "Focus revenu sur la carte",
+      "ok": true
+    },
+    {
+      "name": "Algorithme actualisé pour P05",
+      "ok": true
+    },
+    {
+      "name": "Pseudo-code consultable",
+      "ok": true
+    },
+    {
+      "name": "Projection activée",
+      "ok": true
+    },
+    {
+      "name": "Une seule vue active",
+      "ok": true
+    },
+    {
+      "name": "Navigation clavier en projection",
+      "ok": true
+    },
+    {
+      "name": "Retour à la lecture",
+      "ok": true
+    },
+    {
+      "name": "Export Markdown effectif",
+      "ok": true
+    },
+    {
+      "name": "Aucun débordement global mobile",
+      "ok": true
+    },
+    {
+      "name": "Algorithme mobile sans débordement",
+      "ok": true
+    },
+    {
+      "name": "Projection mobile avec une vue",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/correction-palette.diff",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/documents/07-rapport-controle-qualite.md",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/manifeste.json",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/documents/06-portfolio-preuves-v1.md",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/documents/05-preuve-25.md",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/documents/09-conducteur-seance-et-reponses.md",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/P02.md",
+      "ok": true
+    },
+    {
+      "name": "Aucune exception JavaScript",
+      "ok": true
+    },
+    {
+      "name": "Aucune ressource locale en erreur",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "browser": "156.0.8078.4",
+  "widths": [
+    1440,
+    390
+  ],
+  "resultat": "CONFORME",
+  "limite": "Navigateur headless isolé ; aucun lecteur écran ni appareil physique testé. Les données saisies sont des données de recette."
+}
