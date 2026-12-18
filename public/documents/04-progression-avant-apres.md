@@ -19,3 +19,13 @@ Le test documentaire vérifie l’existence des deux versions et la différence 
 ## Démonstration en séance
 
 Ouvrir le diff, retrouver une ligne supprimée et sa nouvelle valeur, expliquer le motif, puis distinguer ce constat de la vérification visuelle de l’application. Faire montrer aux participants une correction réelle de leur propre projet.
+
+## P09 — Un second avant/après, centré sur un comportement PWA
+
+Dépôt : atelier-entrepreneur-ln-ia-v2. Fichier assets/pwa-manager.js. Avant : `2c49fd3204d0f8e0755b8279dd9fa4a57ebb7357`. Après : `12bd928f4920e955ac42a25525da4d683d79e49c`.
+
+Avant, waiting() affichait Appliquer dès qu’un worker attendait. Après, la condition exige aussi un contrôleur actif ; le bouton est explicitement masqué dans le cas contraire. Le changement est retrouvé dans le diff GitHub.
+
+[Diff inclus](../preuves/P09-correctif.diff) · [Recette historique](../preuves/P09-recette-historique.md) · [Comparaison GitHub](https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2/compare/2c49fd3204d0f8e0755b8279dd9fa4a57ebb7357...12bd928f4920e955ac42a25525da4d683d79e49c).
+
+Le rapport du 2 décembre décrit le correctif et une mise à jour publique dans Edge. Il n’est pas présenté comme rejoué aujourd’hui. Le chargement PWA actuel P08 concerne une autre application et ne remplace pas un rejeu des deux versions de P09.

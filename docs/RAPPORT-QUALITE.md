@@ -1,3 +1,5 @@
+> Version actuelle : voir [le rapport v1.1.0](RAPPORT-QUALITE-v1.1.md). Les constats ci-dessous sont conservés comme historique v1.0.0.
+
 # Rapport de qualité — Cas réel du Challenge Automne
 
 ## Résultat actuel

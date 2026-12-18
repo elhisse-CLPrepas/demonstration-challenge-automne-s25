@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-18T17:31:27+01:00",
+  "sources": [
+    {
+      "id": "P08",
+      "repository": "atelier-web-module05-ln-ia",
+      "path": "docs/preuve-deploiement-pages-S20.md",
+      "ref": "b09c51d4bef642fd9b140ea2710e5606b2a7c6cd",
+      "sha256": "de7fc8b9aa275a73204b31be3cdb91ebf4a351831812169a060fc14c90c84d3f",
+      "sourceUrl": "https://github.com/elhisse-CLPrepas/atelier-web-module05-ln-ia/blob/b09c51d4bef642fd9b140ea2710e5606b2a7c6cd/docs/preuve-deploiement-pages-S20.md",
+      "checkedAt": "2026-12-18T17:31:27+01:00"
+    },
+    {
+      "id": "P08",
+      "path": "manifest.webmanifest",
+      "ref": "b09c51d4bef642fd9b140ea2710e5606b2a7c6cd",
+      "sha256": "cfb86780af68ab5811ed0834d9ac6ca3aab31ef08192adb9d10e15c0c804694c"
+    },
+    {
+      "id": "P08",
+      "path": "service-worker.js",
+      "ref": "b09c51d4bef642fd9b140ea2710e5606b2a7c6cd",
+      "sha256": "1b825aa874e676fc61be57b15b30c2f289cdab2cf822b34b2f39d08af825352c"
+    },
+    {
+      "id": "P09",
+      "repository": "atelier-entrepreneur-ln-ia-v2",
+      "path": "assets/pwa-manager.js",
+      "ref": "12bd928f4920e955ac42a25525da4d683d79e49c",
+      "sha256": "2a2bcd5620cd33a6338b1b631c965dce5ece7f98ffbd229394b6571d58ca00b5",
+      "sourceUrl": "https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2/blob/12bd928f4920e955ac42a25525da4d683d79e49c/assets/pwa-manager.js",
+      "checkedAt": "2026-12-18T17:31:27+01:00"
+    },
+    {
+      "id": "P10",
+      "repository": "demonstration-seance-23-ln-ia",
+      "path": "VERSIONNEMENT-LOCAL.md",
+      "ref": "a6f6e1056e826bdc5c4f3146e7032ff63f3eb967",
+      "sha256": "01e2f15aec39d69a2da4994249b14b8b8e3f3b05ce8fd4ad34587be534388df1",
+      "sourceUrl": "https://github.com/elhisse-CLPrepas/demonstration-seance-23-ln-ia/blob/a6f6e1056e826bdc5c4f3146e7032ff63f3eb967/VERSIONNEMENT-LOCAL.md",
+      "checkedAt": "2026-12-18T17:31:27+01:00"
+    }
+  ],
+  "decision": "P08 PWA publiée, P09 correctif versionné et recette historique, P10 dépôt réel S23. Les modèles d’été et exécutions fictives ne servent pas de preuves nouvelles."
+}

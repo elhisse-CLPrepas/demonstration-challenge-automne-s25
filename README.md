@@ -1,6 +1,6 @@
 # Le challenge par les preuves — LN-IA
 
-Présentation Vite du cas réel du Challenge 100 Jours, Relance Automne 2026. Le projet documente la conception et la maintenance effectives du dispositif : sept preuves, matrice, correction Git réelle, organigrammes, algorithme de sélection et fiche exportable.
+Présentation Vite du cas réel du Challenge 100 Jours, Relance Automne 2026. Le projet documente la conception et la maintenance effectives du dispositif : dix preuves, matrice, correction Git réelle, organigrammes, algorithme de sélection et fiche exportable.
 
 ## Ouvrir et présenter
 
@@ -13,7 +13,7 @@ npm run dev
 
 Ouvrir l’URL locale affichée, avec le chemin `/demonstration-challenge-automne-s25/`.
 
-- Le menu permet de suivre les 13 vues.
+- Le menu permet de suivre les 14 vues.
 - Projeter ou P masque le menu pour la présentation. Échap quitte ce mode.
 - Les flèches et Page précédente/suivante changent d’étape hors des champs de saisie.
 - Notes affiche les relances du formateur.
@@ -51,3 +51,9 @@ Références de configuration : [déploiement Vite sur GitHub Pages](https://vit
 Modifier src/main.js pour les vues, src/style.css pour l’interface et src/evidence.json pour les métadonnées. Actualiser les extraits et le manifeste ensemble lors d’une nouvelle sélection. Relancer les contrôles, tester les changements puis créer un nouveau commit. Ne pas transférer l’ancien dossier V1 de cas pédagogiques vers cette publication.
 
 Recette publique : 27 contrôles réussis. [Trace de publication](docs/PUBLICATION.md) et [rapport qualité](docs/RAPPORT-QUALITE.md).
+
+## Extension v1.1.0 — Trois preuves GitHub
+
+P08 : PWA réelle du Module 05. P09 : correctif versionné du bouton de mise à jour PWA, commits 2c49fd3 et 12bd928. P10 : dépôt autonome S23 et synchronisation GitHub, commits 9db79c3 et a6f6e10. Les références fixes, extraits et diffs sont inclus. Les tests historiques restent datés ; les vérifications actuelles figurent dans les rapports v1.1.
+
+Rapport actuel : [qualité v1.1.0](docs/RAPPORT-QUALITE-v1.1.md). Les chiffres 27 des recettes précédentes décrivent la v1.0.

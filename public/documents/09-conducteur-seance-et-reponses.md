@@ -27,3 +27,10 @@ Chaque participant choisit une réalisation réelle de son challenge, renseigne 
 Raccourcis : flèches gauche et droite ou Page précédente/suivante pour les étapes hors champs de saisie ; P pour projeter ; Échap pour quitter la projection. Notes affiche les relances du formateur. Imprimer permet de conserver une version papier ou PDF via le navigateur.
 
 Les réponses personnelles et les validations du formateur restent à recueillir pendant l’atelier. Aucune réponse n’est préremplie au nom des participants.
+
+## Approfondissement P08–P10 — 15 minutes proposées
+
+1. Ouvrir P08 puis son application publique. Question : qu’est-ce qui étaye la qualification PWA ? Réponse : manifeste standalone, worker, portée et trace de publication ; l’installation réelle reste un essai distinct.
+2. Ouvrir la nouvelle vue PWA et GitHub. Question : que corrige P09 ? Réponse : le bouton Appliquer exige désormais un worker en attente et un contrôleur actif, puis se masque dans les autres cas. Montrer les deux commits et la recette datée.
+3. Ouvrir P10 et son diff. Question : que prouve le dépôt S23 ? Réponse : le dépôt autonome, les fichiers sélectionnés et la synchronisation sont réels ; les nouveaux essais fictifs locaux restent exclus. Aucune PR ou publication Pages n’est annoncée pour ce dépôt.
+4. Faire choisir à chacun une production comparable de son propre travail et demander un lien, un commit et une limite précise.

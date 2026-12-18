@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18T16:14:09.148Z",
+  "date": "2026-12-18T16:42:24.218Z",
   "url": "http://127.0.0.1:4185/demonstration-challenge-automne-s25/",
   "checks": [
     {
@@ -7,11 +7,11 @@
       "ok": true
     },
     {
-      "name": "Treize vues présentes",
+      "name": "Quatorze vues présentes",
       "ok": true
     },
     {
-      "name": "Sept cartes de preuve",
+      "name": "Dix cartes de preuve",
       "ok": true
     },
     {
@@ -35,7 +35,35 @@
       "ok": true
     },
     {
-      "name": "Algorithme actualisé pour P05",
+      "name": "Nouvelle preuve P08 consultable",
+      "ok": true
+    },
+    {
+      "name": "Source GitHub fixe P08",
+      "ok": true
+    },
+    {
+      "name": "Nouvelle preuve P09 consultable",
+      "ok": true
+    },
+    {
+      "name": "Source GitHub fixe P09",
+      "ok": true
+    },
+    {
+      "name": "Nouvelle preuve P10 consultable",
+      "ok": true
+    },
+    {
+      "name": "Source GitHub fixe P10",
+      "ok": true
+    },
+    {
+      "name": "Avant/après PWA visible",
+      "ok": true
+    },
+    {
+      "name": "Algorithme actualisé pour P09",
       "ok": true
     },
     {
@@ -79,6 +107,18 @@
       "ok": true
     },
     {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/P09-correctif.diff",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/P09-recette-historique.md",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/P10-diff-synchronisation.diff",
+      "ok": true
+    },
+    {
       "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/documents/07-rapport-controle-qualite.md",
       "ok": true
     },
@@ -99,7 +139,7 @@
       "ok": true
     },
     {
-      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/P02.md",
+      "name": "Téléchargement HTTP 200 /demonstration-challenge-automne-s25/preuves/P10.md",
       "ok": true
     },
     {

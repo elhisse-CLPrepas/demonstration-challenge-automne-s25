@@ -18,3 +18,8 @@ Installation depuis le cache local, build et 25 liens Markdown vérifiés. Recet
 Dépôt distant initialement vide, README initialisé par API. Incompatibilité client SHA-1 / serveur SHA-256 résolue par un dépôt local compatible, récupération du point de départ distant puis commits de sources et de rapports. Push normal réussi, sans force. Les premiers historiques restent sauvegardés localement hors de la publication.
 
 GitHub Actions 50347691641 a terminé en succès. L’URL publique et les téléchargements ont été testés. Les résultats détaillés et la trace de publication sont dans PUBLICATION.md et recette-navigateur-public.json.
+
+
+## v1.1.0 — Trois preuves GitHub supplémentaires
+
+Recherche connecteur GitHub puis lecture des références fixes et diffs. P08 : PWA réelle Module 05. P09 : correctif du bouton Appliquer de la PWA Entrepreneur, deux commits et rapport daté. P10 : dépôt autonome S23, commit initial et synchronisation. Les exécutions fictives et archives S22 ne deviennent pas des preuves nouvelles. Sept preuves conservées, dix au total, quatorze vues.

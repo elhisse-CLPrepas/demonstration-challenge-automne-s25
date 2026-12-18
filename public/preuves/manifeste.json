@@ -1,6 +1,7 @@
 {
   "date": "2026-12-18",
-  "objet": "Cas réel : production du Challenge Automne",
+  "version": "1.1.0",
+  "objet": "Dix réalisations réelles du Challenge Automne",
   "preuves": [
     {
       "id": "P01",
@@ -134,6 +135,94 @@
       "download": "preuves/P07.md",
       "nature": "Réalisation réelle du dispositif de formation",
       "verification": "Source ouverte et empreinte calculée le 18 décembre 2026. Contrôles historiques cités avec leur date."
+    },
+    {
+      "id": "P08",
+      "module": "05",
+      "seance": "S17–S20",
+      "title": "La PWA Module 05 publiée et contrôlée",
+      "skill": "Livrer une application progressive avec une recette traçable",
+      "result": "Le dépôt contient le manifeste standalone, le service worker et la preuve Pages du 30 novembre : 11 ressources HTTP et 43 contrôles publics rapportés. Vérification actuelle : cinq contrôles conformes, dont worker actif et rechargement du socle sans réseau dans un profil isolé.",
+      "limit": "Installation système et mise à jour entre installations existantes non testées. Le hors connexion actuel est testé dans Chromium isolé ; les 43 contrôles de l’ancien rapport restent historiques.",
+      "path": "atelier-web-module05-ln-ia/docs/preuve-deploiement-pages-S20.md",
+      "locator": "L1–L26",
+      "sha256": "de7fc8b9aa275a73204b31be3cdb91ebf4a351831812169a060fc14c90c84d3f",
+      "commit": "b09c51d4bef642fd9b140ea2710e5606b2a7c6cd",
+      "repo": "https://github.com/elhisse-CLPrepas/atelier-web-module05-ln-ia",
+      "sourceUrl": "https://github.com/elhisse-CLPrepas/atelier-web-module05-ln-ia/blob/b09c51d4bef642fd9b140ea2710e5606b2a7c6cd/docs/preuve-deploiement-pages-S20.md",
+      "tracked": true,
+      "download": "preuves/P08.md",
+      "nature": "Réalisation réelle du Challenge Automne vérifiée sur GitHub",
+      "verification": "Source GitHub consultée à une référence fixe le 18 décembre 2026 ; résultats historiques distingués des tests actuels.",
+      "provenance": "github",
+      "checkedAt": "2026-12-18T17:31:27+01:00",
+      "liveUrl": "https://elhisse-clprepas.github.io/atelier-web-module05-ln-ia/",
+      "currentChecks": {
+        "date": "2026-12-18T16:33:00.115Z",
+        "passed": 5,
+        "report": "preuves/P08-recette-actuelle.json",
+        "scope": "Chromium isolé ; rechargement du socle avec réseau désactivé dans le contexte de test."
+      }
+    },
+    {
+      "id": "P09",
+      "module": "05",
+      "seance": "S20 · prolongement du 2 décembre",
+      "title": "Avant/après : corriger le bouton de mise à jour PWA",
+      "skill": "Corriger un comportement et conserver les deux états Git",
+      "result": "Le correctif exige un worker en attente et un contrôleur actif avant d’afficher Appliquer. Le diff ajoute aussi le masquage explicite du bouton. La recette du 2 décembre documente la mise à jour publique dans Edge.",
+      "limit": "Deux commits réels et une recette historique prouvent le correctif documenté. L’ancien environnement Edge et les deux versions publiques ne sont pas rejoués aujourd’hui ; aucun gain d’apprentissage n’est déduit.",
+      "path": "atelier-entrepreneur-ln-ia-v2/assets/pwa-manager.js",
+      "locator": "L8–L13",
+      "sha256": "2a2bcd5620cd33a6338b1b631c965dce5ece7f98ffbd229394b6571d58ca00b5",
+      "commit": "12bd928f4920e955ac42a25525da4d683d79e49c",
+      "repo": "https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2",
+      "sourceUrl": "https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2/blob/12bd928f4920e955ac42a25525da4d683d79e49c/assets/pwa-manager.js",
+      "tracked": true,
+      "download": "preuves/P09.md",
+      "nature": "Réalisation réelle du Challenge Automne vérifiée sur GitHub",
+      "verification": "Source GitHub consultée à une référence fixe le 18 décembre 2026 ; résultats historiques distingués des tests actuels.",
+      "provenance": "github",
+      "checkedAt": "2026-12-18T17:31:27+01:00",
+      "comparison": {
+        "before": "2c49fd3204d0f8e0755b8279dd9fa4a57ebb7357",
+        "after": "12bd928f4920e955ac42a25525da4d683d79e49c",
+        "beforeLine": "function waiting(){if(registration?.waiting){applyButton.hidden=false;updateStatus.textContent='Nouvelle version téléchargée. Vous pouvez l’appliquer.';return true;}return false;}",
+        "afterLine": "function waiting(){if(registration?.waiting&&navigator.serviceWorker.controller){applyButton.hidden=false;updateStatus.textContent='Nouvelle version téléchargée. Vous pouvez l’appliquer.';return true;}applyButton.hidden=true;return false;}",
+        "diffUrl": "https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2/compare/2c49fd3204d0f8e0755b8279dd9fa4a57ebb7357...12bd928f4920e955ac42a25525da4d683d79e49c",
+        "reportUrl": "https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2/blob/fbc002d3d1a13c8b2b601b180d398d0ca9a5c468/PREUVE-PAGES-PWA.md"
+      }
+    },
+    {
+      "id": "P10",
+      "module": "06",
+      "seance": "S23",
+      "title": "Git–GitHub S23 : un dépôt autonome réellement synchronisé",
+      "skill": "Isoler un projet, relire l’index et synchroniser sans forcer",
+      "result": "Le dépôt GitHub contient le commit initial 9db79c3 et le commit documentaire a6f6e10. La trace décrit l’exclusion des exécutions, la vérification de l’index, le push normal et la comparaison local/distant.",
+      "limit": "La preuve porte sur le dépôt et les opérations Git réellement documentées. Les essais fictifs locaux restent exclus, les archives S22 ne deviennent pas des preuves S23 nouvelles, et aucune publication Pages de ce dépôt n’est revendiquée.",
+      "path": "demonstration-seance-23-ln-ia/VERSIONNEMENT-LOCAL.md",
+      "locator": "L15–L21",
+      "sha256": "01e2f15aec39d69a2da4994249b14b8b8e3f3b05ce8fd4ad34587be534388df1",
+      "commit": "a6f6e1056e826bdc5c4f3146e7032ff63f3eb967",
+      "repo": "https://github.com/elhisse-CLPrepas/demonstration-seance-23-ln-ia",
+      "sourceUrl": "https://github.com/elhisse-CLPrepas/demonstration-seance-23-ln-ia/blob/a6f6e1056e826bdc5c4f3146e7032ff63f3eb967/VERSIONNEMENT-LOCAL.md",
+      "tracked": true,
+      "download": "preuves/P10.md",
+      "nature": "Réalisation réelle du Challenge Automne vérifiée sur GitHub",
+      "verification": "Source GitHub consultée à une référence fixe le 18 décembre 2026 ; résultats historiques distingués des tests actuels.",
+      "provenance": "github",
+      "checkedAt": "2026-12-18T17:31:27+01:00",
+      "gitHistory": [
+        {
+          "sha": "9db79c321a15c15bce45cc06d5062ebd7c56423b",
+          "title": "Initialiser la démonstration locale et préserver les archives S22"
+        },
+        {
+          "sha": "a6f6e1056e826bdc5c4f3146e7032ff63f3eb967",
+          "title": "Documenter la synchronisation du dépôt sur GitHub"
+        }
+      ]
     }
   ]
 }

@@ -21,3 +21,13 @@ Chaque source listée a été ouverte intégralement lors de la qualification. S
 Les anciennes sélections centrées sur des invitations d’exemple, des guides fictifs et des mini-sites de cas fictifs sont retirées. Les ateliers qui contiennent des exercices restent des réalisations réelles du dispositif ; leurs histoires d’exercice ne servent pas de preuve d’expérience réelle.
 
 Les modèles vierges, copies, dépendances et archives de diffusion n’ajoutent pas de preuves. Les autres fichiers repérés restent hors du périmètre qualifié de cette sélection. Les formats Word, PDF et archives ne sont pas proclamés lus du seul fait de leur présence.
+
+## Trois sources GitHub ajoutées en v1.1.0
+
+| Preuve | Source à référence fixe | Repère |
+|---|---|---|
+| P08 | [Source GitHub](https://github.com/elhisse-CLPrepas/atelier-web-module05-ln-ia/blob/b09c51d4bef642fd9b140ea2710e5606b2a7c6cd/docs/preuve-deploiement-pages-S20.md) | L1–L26 |
+| P09 | [Source GitHub](https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2/blob/12bd928f4920e955ac42a25525da4d683d79e49c/assets/pwa-manager.js) | L8–L13 |
+| P10 | [Source GitHub](https://github.com/elhisse-CLPrepas/demonstration-seance-23-ln-ia/blob/a6f6e1056e826bdc5c4f3146e7032ff63f3eb967/VERSIONNEMENT-LOCAL.md) | L15–L21 |
+
+Les sources ont été téléchargées à la référence indiquée, leur empreinte SHA-256 calculée et les diffs examinés. Les noms P01 à P07 restent inchangés.

@@ -72,6 +72,30 @@ Deux commits existants permettent de comparer la palette sombre et le retour à 
 
 [Consulter la preuve P07](../preuves/P07.md).
 
+### P08 — La PWA Module 05 publiée et contrôlée
+
+Le dépôt contient le manifeste standalone, le service worker et la preuve Pages du 30 novembre : 11 ressources HTTP et 43 contrôles publics rapportés. Vérification actuelle : cinq contrôles conformes, dont worker actif et rechargement du socle sans réseau dans un profil isolé.
+
+**Compétence :** Livrer une application progressive avec une recette traçable. **Limite :** Le rapport historique ne teste ni installation système ni mise à jour installée. Une vérification actuelle distincte du worker et du hors connexion est consignée si réalisée.
+
+[Lire la fiche P08](../preuves/P08.md).
+
+### P09 — Avant/après : corriger le bouton de mise à jour PWA
+
+Le correctif exige un worker en attente et un contrôleur actif avant d’afficher Appliquer. Le diff ajoute aussi le masquage explicite du bouton. La recette du 2 décembre documente la mise à jour publique dans Edge.
+
+**Compétence :** Corriger un comportement et conserver les deux états Git. **Limite :** Deux commits réels et une recette historique prouvent le correctif documenté. L’ancien environnement Edge et les deux versions publiques ne sont pas rejoués aujourd’hui ; aucun gain d’apprentissage n’est déduit.
+
+[Lire la fiche P09](../preuves/P09.md).
+
+### P10 — Git–GitHub S23 : un dépôt autonome réellement synchronisé
+
+Le dépôt GitHub contient le commit initial 9db79c3 et le commit documentaire a6f6e10. La trace décrit l’exclusion des exécutions, la vérification de l’index, le push normal et la comparaison local/distant.
+
+**Compétence :** Isoler un projet, relire l’index et synchroniser sans forcer. **Limite :** La preuve porte sur le dépôt et les opérations Git réellement documentées. Les essais fictifs locaux restent exclus, les archives S22 ne deviennent pas des preuves S23 nouvelles, et aucune publication Pages de ce dépôt n’est revendiquée.
+
+[Lire la fiche P10](../preuves/P10.md).
+
 ## Progression réelle
 
 La palette S25 change entre 0bf2b15 et 04fe206. Les deux états et le diff sont inclus. La comparaison prouve la correction du code. Elle ne mesure pas les apprentissages.
@@ -97,3 +121,11 @@ En S26, le 21 décembre 2026, relire le récit et l’index, compléter les obse
 ## Portée
 
 Portfolio de réalisations du dispositif réel. Sources historiques citées avec leurs limites. Aucun cas inventé n’est utilisé pour remplacer l’histoire du challenge.
+
+## Index complémentaire v1.1.0
+
+- [P08 — La PWA Module 05 publiée et contrôlée](../preuves/P08.md)
+- [P09 — Avant/après : corriger le bouton de mise à jour PWA](../preuves/P09.md)
+- [P10 — Git–GitHub S23 : un dépôt autonome réellement synchronisé](../preuves/P10.md)
+
+La sélection comprend désormais dix preuves. P09 ajoute un avant/après comportemental documenté ; P10 montre la production effective du dépôt Git d’atelier.

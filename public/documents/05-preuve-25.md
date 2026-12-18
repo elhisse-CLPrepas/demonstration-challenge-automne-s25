@@ -4,15 +4,15 @@
 
 ## Résultat
 
-Sept preuves P01 à P07 couvrent les sept modules. Une sélection, une matrice, un avant/après Git réel et un portfolio V1 sont produits. La présentation Vite constitue un nouveau livrable du dispositif.
+Dix preuves P01 à P10 couvrent les sept modules. Une sélection, une matrice, un avant/après Git réel et un portfolio V1 sont produits. La présentation Vite constitue un nouveau livrable du dispositif.
 
 ## Trois preuves représentatives
 
 | Preuve | Compétence | Ce qui est montré |
 |---|---|---|
-| P02 — Audit S06 | Qualifier un état technique | Build réussi et échec de publication sont distingués dans un vrai rapport |
-| P05 — Synchronisation S18 | Organiser fichiers et versions | Copies et sauvegardes documentées entre ateliers |
-| P07 — Correction S25 | Montrer une progression versionnée | Deux états CSS issus de deux commits existants |
+| P08 — PWA Module 05 | Livrer et contrôler une PWA | Manifeste, worker et preuve de déploiement réel |
+| P09 — Correctif de mise à jour | Corriger un comportement | Deux commits, diff et recette historique du correctif |
+| P10 — Git–GitHub S23 | Versionner et synchroniser | Dépôt autonome, deux commits et trace de push sans force |
 
 ## Contrôles et décision
 

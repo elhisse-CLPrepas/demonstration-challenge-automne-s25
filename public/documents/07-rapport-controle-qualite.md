@@ -30,3 +30,15 @@ Compilation et contrôle des 25 liens Markdown conformes. Recette Chromium isol�
 ## Publication effectivement réalisée
 
 Dépôt dédié et GitHub Pages en ligne. Première exécution Actions 50347691641 réussie. Recette sur la vraie URL publique : 27/27 contrôles conformes. Les rapports et captures publics sont conservés dans le dossier docs/ du dépôt. La validation pédagogique finale demeure au pilote.
+
+## Extension v1.1.0 — Qualification GitHub
+
+P08, P09 et P10 consultées à des références de commit fixes. Fichiers, rapports et diffs conservés avec leurs limites. La recette de la présentation est rejouée pour dix preuves et quatorze vues. Les résultats v1.0 ci-dessus restent historiques ; les constats actuels figurent dans le rapport v1.1 du dépôt.
+
+### P08 — Vérification actuelle
+
+Cinq contrôles conformes : HTTP, manifeste, icônes, worker actif et rechargement sans réseau dans Chromium isolé. [Résultats détaillés](../preuves/P08-recette-actuelle.json). L’installation système et la mise à jour d’une installation existante restent non testées.
+
+### Recette locale v1.1 terminée
+
+37/37 contrôles navigateur conformes et 38 liens Markdown locaux vérifiés. Dix preuves et quatorze vues. Les chiffres 27 précédents décrivent la v1.0. Les cinq tests actuels P08 sont consignés séparément.
